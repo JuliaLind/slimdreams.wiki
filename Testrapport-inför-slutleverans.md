@@ -3,93 +3,89 @@
 ## installera PWA via safari 2025-05-28
 
 1. på dator
+![bild](https://github.com/user-attachments/assets/856b5de6-da4a-44a8-8e09-ad8848053080)
 
-![Skärmbild 2025-05-28 175457.png](uploads/7dbe17c996cac4dbcebd51bfc77d2fd6/Sk%C3%A4rmbild_2025-05-28_175457.png){width="362" height="153"}
+![bild](https://github.com/user-attachments/assets/4ded1404-aa63-42f5-afd3-28d3cb3a1762)
 
-![Skärmbild 2025-05-28 175510.png](uploads/fdfa9d969fe011839d9be2222eb63590/Sk%C3%A4rmbild_2025-05-28_175510.png){width="334" height="207"}
+![bild](https://github.com/user-attachments/assets/f2218751-f754-4c25-8c47-bb0164996a10)
 
-![bild.png](uploads/4e65a9cfd9debfafaba9730fa8d48eb3/bild.png){width="596" height="255"}
+2. på telefon  
 
-2. på telefon
-
-![image.png](uploads/dcea353df45cec2dd8d2c79a2e968c96/image.png){width=311 height=674}
-
-![image.png](uploads/dbeedb757a61e45a42319f50a4a07e49/image.png){width=313 height=678}
+![bild](https://github.com/user-attachments/assets/2a0bd2de-40aa-4dc6-a587-b28384f04285)
+![bild](https://github.com/user-attachments/assets/84f12fe2-e7dc-48e4-8363-28bd40e354c9)
 
 ## Google lighthouse - 2025-05-25
 
-![bild.png](uploads/96641fbf682ead606db5984fbb9867c8/bild.png){width="386" height="184"}
-
-![bild.png](uploads/3e8fba8532d1907c5b11a60fc5f81554/bild.png){width="381" height="183"}
+![bild](https://github.com/user-attachments/assets/df838d2c-ef09-4e11-b388-359914ee4518)
+![bild](https://github.com/user-attachments/assets/dd69ccf6-72ce-4ed7-9dbc-ad3f8cf80702)
 
 På inloggningssidan har formuläret accessibility varningar i form av felaktiga aria labels - dessa kommer från Primevue komponenter och kan tyvärr inte åtgärdas utan att ersätta komponenterna med generiska HTML element, har ej åtgärdats pga tidsbegräsning.
 
 ## Enhetstester auth-server 2025-05-24
+![bild](https://github.com/user-attachments/assets/203406e7-15b9-4b36-a6b7-30856c36288b)
 
-![bild.png](uploads/aacf7cda499da101956a52eb35629104/bild.png)
+![bild](https://github.com/user-attachments/assets/2f6017b5-60fa-4d57-bb18-25abda63cc63)
 
-![bild.png](uploads/6dc7abd4850360e926b41b55387ca687/bild.png)
-
-![bild.png](uploads/f6c9e6b355eaae39d37247f19fcd2649/bild.png){width="608" height="206"}
+![bild](https://github.com/user-attachments/assets/09fa04a6-7bff-4d1a-ba53-ad563d9244da)
 
 ## Scenariotester auth-server 2025-05-24
 
-![bild.png](uploads/169f6e998bc32f3d5f9dad76ce79b889/bild.png){width="573" height="540"}
+![bild](https://github.com/user-attachments/assets/e16b801e-c2d0-42c4-8ad5-7f8b3f11da50)
 
-![bild.png](uploads/93c05b042cabb8cba0116ef28fff916a/bild.png)
+![bild](https://github.com/user-attachments/assets/1b8802ea-1658-4f2c-8eab-f02324500441)
 
-![bild.png](uploads/9172b09278bcdf4b765d3445eff7593d/bild.png){width="694" height="330"}
+![bild](https://github.com/user-attachments/assets/002580b5-d279-4c95-b302-c678e003fd2d)
 
 ## E2E-tester 2025-05-24
 
-![bild.png](uploads/9a0b8f4a5eff006c333388bfa5498e9e/bild.png){width="636" height="374"}
+![e2e-test registration](https://github.com/user-attachments/assets/5efdd646-5248-43de-8053-9d31c732372b)
 
-![bild.png](uploads/c0198e5d9e03c81f17111968f6ccd316/bild.png){width="569" height="335"}![bild.png](uploads/e2cd993a87464273adf08631e0542c50/bild.png){width="441" height="132"}
+![e2e-test login](https://github.com/user-attachments/assets/ec1f765d-9aa4-4275-93cd-f7aa04babf01)
+![e2e-test visit home-page](https://github.com/user-attachments/assets/83352458-f6ca-4c04-a5b8-4c39a099b9ce)
 
-![bild.png](uploads/cdfc9ab6f1dafb0b08bf9eb8ff126176/bild.png){width="541" height="192"}
+![e2e-test token management](https://github.com/user-attachments/assets/f2c6e478-47b4-4802-881d-f843474623ce)
 
-![bild.png](uploads/129f69b50b5a378abb53783b14fa1c8d/bild.png){width="713" height="129"}
+![e2e-test food data](https://github.com/user-attachments/assets/4ccb2346-2458-4d15-bc4a-03b86545804d)
 
-![bild.png](uploads/ea8ce39c1b6fdbf1151b661ce9b80e46/bild.png)
+![e2e-test personal plan](https://github.com/user-attachments/assets/98137d2f-74a5-4f14-b660-5e6f3796a217)
 
-![bild.png](uploads/0a99d4d6d44884e88b43b4500d5a3579/bild.png)
+![e2e-test meals](https://github.com/user-attachments/assets/3adc5b98-04bd-4faf-bc47-aa7390371180)
 
-![bild.png](uploads/dfdd830cf8e758820b6a0dccce21bc95/bild.png)
+![e2e-test add food to meal](https://github.com/user-attachments/assets/dcb54bbe-4709-4a6d-a1af-3e9df16ace04)
 
-![bild.png](uploads/4d388cebe3d0524b1109261e71460871/bild.png){width="759" height="226"}
+![e2e-test delete food from meal](https://github.com/user-attachments/assets/349c4d1b-9898-439d-b13c-595cf5be3f36)
 
-![bild.png](uploads/a87fe30e13937c246d0a09267cc0b7bb/bild.png){width="773" height="215"}
+![e2e-test edit food in meal](https://github.com/user-attachments/assets/2f266ea8-8716-46fd-b731-1957e650219f)
 
-![bild.png](uploads/635ebb6af216de2014c39ae284c48bf3/bild.png)
+![e2e-test delete account](https://github.com/user-attachments/assets/0ed50b65-ebea-41a1-9ba5-d94643f6b5d5)
 
-![bild.png](uploads/45b5bcf12b362415cb2004c036efbcbe/bild.png)
+![e2e-test log out](https://github.com/user-attachments/assets/9990b0c6-2f7b-437d-8617-03f5d540f1b3)
 
-![bild.png](uploads/214777a2bb3a46a6429e1f795d34e461/bild.png)
-
+![e2e-test statistics](https://github.com/user-attachments/assets/43900234-a65f-4965-b0f2-c5ba2d28cb78)
 ## Enhetstester web-server 2025-05-24
 
-![bild.png](uploads/e96fb1f1c663c32af7d81e3de19e7c83/bild.png){width="811" height="579"}
+![web-server enhetstester-1](https://github.com/user-attachments/assets/9dd19a23-ea9b-4b60-a703-57aaf5f2b3fb)
 
-![bild.png](uploads/e7fac2e713d0435b7b78e95d1af689d5/bild.png)
+![web-server enhetstester-2](https://github.com/user-attachments/assets/5d54334b-32d6-4aa7-a11e-87d59cd00517)
 
-![bild.png](uploads/2e04a5adc846594012f8676f68be4e8f/bild.png)
+![web-server enhetstester-3](https://github.com/user-attachments/assets/e986bec7-9f0c-4155-88b3-0065a25c99b2)
 
-![bild.png](uploads/82e5fcf9d03ba52210974927fdcfcf48/bild.png)
+![web-server component-test-1](https://github.com/user-attachments/assets/c919d761-d8c8-412b-91e7-eccecd435248)
 
-![bild.png](uploads/b8a8bc99d84f6294ed276bacb2d9b952/bild.png){width="668" height="810"}
+![web-server unit-and componenttests coverage](https://github.com/user-attachments/assets/528ca1ed-9727-42cf-b1fa-e209d23dd81e)
 
 ## Scenario-tester data-server 2025-02-24
 
-![bild.png](uploads/edf2361bfa43868f79b466c8abe8d1f3/bild.png)
+![data-server scenario tests 1](https://github.com/user-attachments/assets/94463fed-0daf-451e-b828-3f3c965490c6)
 
-![bild.png](uploads/ebb093fb25c255ec43f60d3d234f65df/bild.png){width="648" height="684"}
+![data-server scenario tests 2](https://github.com/user-attachments/assets/41febfbf-9bb8-4523-ab40-073864223001)
 
-![bild.png](uploads/36f62c7746184c0ea88ff3f652c918db/bild.png){width="648" height="403"}
+![data-server scenario test coverage](https://github.com/user-attachments/assets/74a77757-bc55-4fde-9d06-73e62eafc745)
 
 ## Enhetstester data-server 2025-02-24
 
-![bild.png](uploads/6cbea02d1b2963ef0f722a2dc5aac86a/bild.png){width="750" height="437"}
+![data-server unit tests](https://github.com/user-attachments/assets/93a57b2e-4dd1-4273-b58f-19c68e5bca7a)
 
 Obs! nedan coverage inkluderar inte de klasser som inte har några enhetstester än! bort se från "all-files"-coverage - är egentligen mycket lägre
 
-![bild.png](uploads/e27c09ea38fc5cee702e265ba3698d9d/bild.png){width="676" height="170"}
+![data-server unit test coverage](https://github.com/user-attachments/assets/7737992e-6738-4b62-a902-edcb35a6e7d9)
