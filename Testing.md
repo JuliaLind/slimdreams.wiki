@@ -23,7 +23,14 @@ Run unit-tests: ```npm run test:unit```
 Run integration-tests: ```npm run test:int``` (only 1 test available in this cathegory)
 Run scenario-tests: ```npm run test:scen```  
 
-### Web-server
+### Web-server  
+
+
+End to end tests are in:  
+
+[https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e ](https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e ) 
+
+Custom global commands for e2e tests are in [https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support](https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support)  
 
 Unit-tests are in: 
 1. [https://github.com/JuliaLind/1dv613-web-server/tree/main/src/services/__tests__](https://github.com/JuliaLind/1dv613-web-server/tree/main/src/services/__tests__)    
@@ -33,11 +40,6 @@ Component tests are in:
 
 [https://github.com/JuliaLind/1dv613-web-server/tree/main/src/components/__tests__](https://github.com/JuliaLind/1dv613-web-server/tree/main/src/components/__tests__)    
 
-End to end tests are in:  
-
-[https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e ](https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e ) 
-
-Custom global commands for e2e tests are in [https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support](https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support)  
   
 
 Enter the web-server directory: ``` cd web-server```   
