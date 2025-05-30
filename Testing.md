@@ -1,0 +1,48 @@
+# Testing
+
+## Automated tests    
+
+First make sure you have cloned the master-repo recursively ```git clone --recurse-submodules https://github.com/JuliaLind/slimdreams``` and installed the neccessary dependencies + created the neccessary .env files and keys by running ```bash init.bash```.  
+
+Now you are ready for testing. You can run all the tests from the master repo with ```bash test.bash```.  
+
+### Auth-server 
+
+The tests are in: https://github.com/JuliaLind/1dv613-auth-server/tree/main/test  
+
+Enter the auth-server directory: ``` cd auth-server```  
+Run unit-tests: ```npm run test:unit```  
+Run scenario-tests: ```npm run test:scen``` 
+
+### Data-server
+
+The tests are in: https://github.com/JuliaLind/1dv613-data-server/tree/main/test  
+
+Enter the data-server directory: ``` cd data-server```   
+Run unit-tests: ```npm run test:unit```   
+Run integration-tests: ```npm run test:int``` (only 1 test available in this cathegory)
+Run scenario-tests: ```npm run test:scen```  
+
+### Web-server
+
+Unit-tests are in: 
+1. https://github.com/JuliaLind/1dv613-web-server/tree/main/src/services/__tests__    
+2. https://github.com/JuliaLind/1dv613-web-server/tree/main/src/helpers/__tests__   
+
+Component tests are in:  
+
+https://github.com/JuliaLind/1dv613-web-server/tree/main/src/components/__tests__    
+
+End to end tests are in:  
+
+https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e  
+
+Custom global commands for e2e tests are in https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support  
+  
+
+Enter the web-server directory: ``` cd web-server```   
+Run unit-tests + component-tests: ```npm run test:unit```   
+Run e2e tests in headless mode (no GUI, runs previous of the built version): ```npm run test:e2e```  
+Run e2e tests with Cypress GUI (useful for debugging and visual checks): ```npm run test:e2e:dev```  
+
+
