@@ -44,7 +44,7 @@ Slutsats - Målet är att skapa en app liknande Lose It!, men som hanterar probl
 - Applikationen ska innehålla näringsinformation om enskilda matvaror (kcal, protein, kolhydrater, socker, fett m.m. per måttenhet).
 - Användaren ska kunna lägga till måltider genom att välja matvaror och specificera mängd. Måltiderna sparas och kan användas som mall för framtida måltider – både av användaren själv och av andra användare.
 - Användaren ska även kunna skapa kombinerade matvaror utifrån de befintliga – till exempel hembakad lasagne eller kanelbullar.
-- Appen kommer att visa kaloriintag och näringsinnehåll per måltid, per dag samt per vecka.
+- Appen kommer att visa kaloriintag och näringsinnehåll per måltid samt per dag.
 - Appen kommer att visualisera användarens data i form av grafer.
 - Appen kommer att ge kontinuerlig feedback, exempelvis om användaren ligger över eller under sitt dagliga mål för energi- eller näringsintag.
 - Appen kommer att följa användarens framsteg och dela ut badges vid uppnådda mål eller milstolpar.
