@@ -8,7 +8,7 @@ Now you are ready for testing. You can run all the tests from the master repo wi
 
 ### Auth-server 
 
-The tests are in: https://github.com/JuliaLind/1dv613-auth-server/tree/main/test  
+The tests are in: [https://github.com/JuliaLind/1dv613-auth-server/tree/main/test](https://github.com/JuliaLind/1dv613-auth-server/tree/main/test)  
 
 Enter the auth-server directory: ``` cd auth-server```  
 Run unit-tests: ```npm run test:unit```  
@@ -16,7 +16,7 @@ Run scenario-tests: ```npm run test:scen```
 
 ### Data-server
 
-The tests are in: https://github.com/JuliaLind/1dv613-data-server/tree/main/test  
+The tests are in: [https://github.com/JuliaLind/1dv613-data-server/tree/main/test](https://github.com/JuliaLind/1dv613-data-server/tree/main/test)  
 
 Enter the data-server directory: ``` cd data-server```   
 Run unit-tests: ```npm run test:unit```   
@@ -26,18 +26,18 @@ Run scenario-tests: ```npm run test:scen```
 ### Web-server
 
 Unit-tests are in: 
-1. https://github.com/JuliaLind/1dv613-web-server/tree/main/src/services/__tests__    
-2. https://github.com/JuliaLind/1dv613-web-server/tree/main/src/helpers/__tests__   
+1. [https://github.com/JuliaLind/1dv613-web-server/tree/main/src/services/__tests__](https://github.com/JuliaLind/1dv613-web-server/tree/main/src/services/__tests__)    
+2. [https://github.com/JuliaLind/1dv613-web-server/tree/main/src/helpers/__tests__](https://github.com/JuliaLind/1dv613-web-server/tree/main/src/helpers/__tests__)   
 
 Component tests are in:  
 
-https://github.com/JuliaLind/1dv613-web-server/tree/main/src/components/__tests__    
+[https://github.com/JuliaLind/1dv613-web-server/tree/main/src/components/__tests__](https://github.com/JuliaLind/1dv613-web-server/tree/main/src/components/__tests__)    
 
 End to end tests are in:  
 
-https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e  
+[https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e ](https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/e2e ) 
 
-Custom global commands for e2e tests are in https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support  
+Custom global commands for e2e tests are in [https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support](https://github.com/JuliaLind/1dv613-web-server/tree/main/cypress/support)  
   
 
 Enter the web-server directory: ``` cd web-server```   
