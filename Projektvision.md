@@ -22,7 +22,6 @@ Applikationen ska hjälpa användaren att planera utifrån individuella föruts�
 ## Användar/mål-grupper
 
 Målgruppen är vuxna över 18 år som vill gå ner i vikt på ett hälsosamt och hållbart sätt. Appen kommer att använda europeiska måttenheter, det vill säga kilogram, meter, gram och milliliter.
-Applikationen kommer att vara tillgänglig på både svenska och engelska, men namnen på livsmedel kommer troligtvis att vara en blandning av språk – beroende på vilken datakälla som används.
 
 ## Marknad
 
