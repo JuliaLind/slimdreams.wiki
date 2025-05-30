@@ -41,7 +41,7 @@ Slutsats - Målet är att skapa en app liknande Lose It!, men som hanterar probl
 ## Baskrav/Egenskaper/Features/Unique Selling Points
 
 - Användaren ska kunna ange sina individuella förutsättningar (ålder, kön, längd, nuvarande vikt, aktivitetsnivå) samt målvikt, och få en uträkning av rekommenderat dagligt kaloriintag och ett uppskattat datum för när målet kan nås.
-- Applikationen ska innehålla näringsinformation om enskilda matvaror (kcal, protein, kolhydrater, socker, fett m.m. per måttenhet). Om användaren saknar en viss matvara ska hen kunna lägga till den själv.
+- Applikationen ska innehålla näringsinformation om enskilda matvaror (kcal, protein, kolhydrater, socker, fett m.m. per måttenhet).
 - Användaren ska kunna lägga till måltider genom att välja matvaror och specificera mängd. Måltiderna sparas och kan användas som mall för framtida måltider – både av användaren själv och av andra användare.
 - Användaren ska även kunna skapa kombinerade matvaror utifrån de befintliga – till exempel hembakad lasagne eller kanelbullar.
 - Appen kommer att visa kaloriintag och näringsinnehåll per måltid, per dag samt per vecka.
