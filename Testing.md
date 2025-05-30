@@ -4,7 +4,11 @@
 
 First make sure you have cloned the master-repo recursively ```git clone --recurse-submodules https://github.com/JuliaLind/slimdreams``` and installed the neccessary dependencies + created the neccessary .env files and keys by running ```bash init.bash```.  
 
-Now you are ready for testing. You can run all the tests from the master repo with ```bash test.bash```.  
+Now you are ready for testing. You can run all the tests from the master repo with 
+
+1. ```bash start.bash``` (docker containers with databases must be running for scenario tests; backend servers must be running for e2e tests)   
+2. ```bash test.bash```  
+3. ```bash stop.bash``` (stop the containers after testing if you don't want to explore system manually)
 
 ### Auth-server 
 
