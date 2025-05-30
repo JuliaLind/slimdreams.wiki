@@ -20,7 +20,7 @@ The tests are in: [https://github.com/JuliaLind/1dv613-data-server/tree/main/tes
 
 Enter the data-server directory: ``` cd data-server```   
 Run unit-tests: ```npm run test:unit```   
-Run integration-tests: ```npm run test:int``` (only 1 test available in this cathegory)
+Run integration-tests: ```npm run test:int``` (only 1 test available in this category)  
 Run scenario-tests: ```npm run test:scen```  
 
 ### Web-server  
