@@ -106,7 +106,7 @@ Användare ska bli presenterade med statisk över:
 3. Diagram över intag av olika näringsämnen för vald dag
 4. Användare med individuellt schema ska kunna se diagram över sin historiska viktutveckling
 5. Användare med individuellt schema ska få feedback kring intag av mineraler och vitaminer och tips på relevanta kosttillskott
-6. Appen kommer att följa användarens framsteg och dela ut badges vid uppnådda mål eller milstolpar
+
 
 ### 13. Badges
 
@@ -168,7 +168,6 @@ Användare ska bli presenterade med statisk över:
 | 1.12.3 | Implementerat |  |
 | 1.12.4 | Implementerat |  |
 | 1.12.5 | Ej implementerat | eftersom inte fick tag i det livsmedelsdatat |
-| 1.12.6 | Ej implementerat |pga tidsbrist |
 | 1.13.1 | Ej implementerat | pga tidsbrist |
 | 1.14.1 | Ej implementerat | kravet tillkom sent + tidsbrist |
 |  |  |  |
