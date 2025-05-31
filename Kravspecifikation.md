@@ -42,8 +42,8 @@
      Samt unik identifierare, och namn. Livsmedel kan optionellt också innehålla varumärke samt representativ bild
 3. Applikationen ska innehålla livsmedel som saknar fullständig data. Dessa ska ej gå att använda innan saknad information har kompletteras. En autentiserad användare ska kunna komplettera saknad data, som då kommer att sparas för framtida användning av samtliga användare.
 4. En användare ska kunna spara portionsstorlek av en matvara i gram och nästa gång kunna välja mellan gram och portion i dropdown listan för enhet. Portionsstorlek ska sparas individuellt per användare och olika användare ska kunna definiera olika portionsstorlek för en och samma matvara.
-5. Extra: Livsmedelsdata ska även innehålla information om innehåll av vitaminer och mineraler per 100g
-6. Användaren ska även kunna skapa kombinerade matvaror utifrån de befintliga
+5. Användaren ska även kunna skapa kombinerade matvaror utifrån de befintliga
+6. Användare ska kunna till en matvara som saknas i listan
 
 ### 5. Individuellt schema
 
@@ -135,7 +135,7 @@ Användare ska bli presenterade med statisk över:
 | 1.4.2 | Implementerat |  |
 | 1.4.3 | Ej implementereat | pga tidsbrist. Icke-komplett data finns i jsonl format under data-server/data/excluded.jsonl |
 | 1.4.4 | Ej implementerat | pga tidsbrist |
-| 1.4.5 | Ej implementerat | fick ej tag i datat |
+| 1.4.5 | Ej implementerat | tidsbrist |
 | 1.4.6 | Ej implementerat | tidsbrist |
 | 1.5.1 | Implementerat |  |
 | 1.5.2 | Implementerat |  |
