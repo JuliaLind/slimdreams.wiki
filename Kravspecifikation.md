@@ -148,7 +148,7 @@ Användare ska bli presenterade med statisk över:
 | 1.6.3 | Implementerat |  |
 | 1.6.4 | Implementerat |  |
 | 1.6.5 | Ej implementerat | pga tidsbrist |
-| 1.6.6 | Ej implementerat | pga tidsbrist |
+| 1.6.6 | Implementerat | | 
 | 1.7.1 | Implementerat |  |
 | 1.7.2 | Implementerat |  |
 | 1.7.3 | Implementerat |  |
