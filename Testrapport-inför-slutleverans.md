@@ -65,6 +65,8 @@ På inloggningssidan har formuläret accessibility varningar i form av felaktiga
 ![e2e-test log out](https://github.com/user-attachments/assets/9990b0c6-2f7b-437d-8617-03f5d540f1b3)
 
 ![e2e-test statistics](https://github.com/user-attachments/assets/43900234-a65f-4965-b0f2-c5ba2d28cb78)
+![e2e-test summary](https://github.com/user-attachments/assets/16f8e8f4-b151-4b36-9507-4839d68f6cbe)
+
 ## Enhetstester web-server 2025-05-24
 
 ![web-server enhetstester-1](https://github.com/user-attachments/assets/9dd19a23-ea9b-4b60-a703-57aaf5f2b3fb)
