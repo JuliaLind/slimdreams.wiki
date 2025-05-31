@@ -181,7 +181,7 @@ Användare ska bli presenterade med statisk över:
 1. För att bevara användarnas integritet ska datat lagras och hanteras på ett sätt som minimerar risken att koppla måltidsdata till en specifik person vid eventuell dataintrång.
 2. Eftersom appen är tänkt att användas från portabla enheter ska den inte förbruka mer data än nödvändigt för sin funktionalitet. Detta innebär att appen ska optimeras för att minimera dataöverföring.
 3. Appens användargränssnittet ska vara optimerad för enheter i storlek mobiltelefon/surfplatta.
-4. För att appen ska upplevas som snabb av slutanvändare får inte landningstiden av innehåll överstiga 1,5 sekunder.
+4. För att appen ska upplevas som snabb av slutanvändare får inte laddningstiden av innehåll överstiga 1,5 sekunder.
 5. Testbarhet: För att systemet ska vara enkelt att underhålla och vidareutveckla, samt för kvalitetssäkring, ska det ha minst 90 % kodtäckning med enhetstester, kompletterat med tillräckligt många end-to-end tester för att säkerställa att helheten fungerar som den ska vid "normal" användning.
 6. Appen ska passera Google lighthouse accessibility-check med 100% (tillräckligt kontrast mellan text och bakgrund, "rätt" ordning på element osv)
 
