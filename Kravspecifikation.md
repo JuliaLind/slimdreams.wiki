@@ -136,7 +136,7 @@ Användare ska bli presenterade med statisk över:
 | 1.4.3 | Ej implementereat | pga tidsbrist. Icke-komplett data finns i jsonl format under data-server/data/excluded.jsonl |
 | 1.4.4 | Ej implementerat | pga tidsbrist |
 | 1.4.5 | Ej implementerat | tidsbrist |
-| 1.4.6 | Ej implementerat | tidsbrist |
+| 1.4.6 | Implementerat | |
 | 1.5.1 | Implementerat |  |
 | 1.5.2 | Implementerat |  |
 | 1.5.3 | Implementerat |  |
@@ -148,7 +148,7 @@ Användare ska bli presenterade med statisk över:
 | 1.6.3 | Implementerat |  |
 | 1.6.4 | Implementerat |  |
 | 1.6.5 | Ej implementerat | pga tidsbrist |
-| 1.6.6 | Implementerat | | 
+| 1.6.6 | Ej implementerat | pga tidsbrist | 
 | 1.7.1 | Implementerat |  |
 | 1.7.2 | Implementerat |  |
 | 1.7.3 | Implementerat |  |
