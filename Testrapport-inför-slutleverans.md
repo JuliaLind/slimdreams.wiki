@@ -74,15 +74,15 @@ På inloggningssidan har formuläret accessibility varningar i form av felaktiga
 
 ![web-server unit-and componenttests coverage](https://github.com/user-attachments/assets/528ca1ed-9727-42cf-b1fa-e209d23dd81e)
 
-## Scenario-tester data-server 2025-02-24
+## Scenario-tester data-server 2025-06-01
 
-![data-server scenario tests 1](https://github.com/user-attachments/assets/94463fed-0daf-451e-b828-3f3c965490c6)
+![data-server scenario tests 1](https://github.com/user-attachments/assets/e727c4d4-1576-4317-b666-1eebb379a27c)
 
-![data-server scenario tests 2](https://github.com/user-attachments/assets/41febfbf-9bb8-4523-ab40-073864223001)
+![data-server scenario tests 2](https://github.com/user-attachments/assets/455697bc-643e-4c7a-8bd9-441d4d07ce04)
 
-![data-server scenario test coverage](https://github.com/user-attachments/assets/74a77757-bc55-4fde-9d06-73e62eafc745)
+![data-server scenario tests coverage](https://github.com/user-attachments/assets/102506b9-a014-41ef-bf6a-1288d2b88b5c)
 
-## Enhetstester data-server 2025-02-24
+## Enhetstester data-server 2025-05-24
 
 ![data-server unit tests](https://github.com/user-attachments/assets/93a57b2e-4dd1-4273-b58f-19c68e5bca7a)
 
