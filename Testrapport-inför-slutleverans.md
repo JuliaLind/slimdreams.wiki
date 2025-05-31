@@ -47,6 +47,9 @@ På inloggningssidan har formuläret accessibility varningar i form av felaktiga
 
 ![e2e-test food data](https://github.com/user-attachments/assets/4ccb2346-2458-4d15-bc4a-03b86545804d)
 
+![e2e-test create new food item](https://github.com/user-attachments/assets/97cf6f64-8659-45ac-acf1-b861110264a1)
+
+
 ![e2e-test personal plan](https://github.com/user-attachments/assets/98137d2f-74a5-4f14-b660-5e6f3796a217)
 
 ![e2e-test meals](https://github.com/user-attachments/assets/3adc5b98-04bd-4faf-bc47-aa7390371180)
