@@ -51,4 +51,9 @@ Run unit-tests + component-tests: ```npm run test:unit```
 Run e2e tests in headless mode (no GUI, runs previous of the built version): ```npm run test:e2e```  
 Run e2e tests with Cypress GUI (useful for debugging and visual checks): ```npm run test:e2e:dev```  
 
+## Manual tests  
+
+Instruciton for manual tests of a few of the requirements are available here:   
+[https://github.com/JuliaLind/slimdreams/tree/main/manual-tests](https://github.com/JuliaLind/slimdreams/tree/main/manual-tests)
+
 
