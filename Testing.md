@@ -54,6 +54,8 @@ Run e2e tests with Cypress GUI (useful for debugging and visual checks): ```npm 
 ## Manual tests  
 
 Instruciton for manual tests of a few of the requirements are available here:   
-[https://github.com/JuliaLind/slimdreams/tree/main/manual-tests](https://github.com/JuliaLind/slimdreams/tree/main/manual-tests)
+[https://github.com/JuliaLind/slimdreams/tree/main/manual-tests](https://github.com/JuliaLind/slimdreams/tree/main/manual-tests)  
+
+Note that the manual tests include url to the old production server. When testing, you shoudl replace https://cscloud6-36.lnu.se](https://cscloud6-36.lnu.se with https://julia-lnu.duckdns.org
 
 
