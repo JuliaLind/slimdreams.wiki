@@ -270,7 +270,7 @@ Applikationen är inte safety-critical, men det finns ett par scenarion där den
    | Krav | Status | Kommentar |
    |------|--------|-----------|
    | 4.1.1 | Implementerat |  |
-   | 4.1.2 | Delvis implementerat | Krav på att fylla i födelsedatum för registrering, registrering kan ej genomföras om användare är under 18. Feedback på hur användaren ligger till i förhållande till rekommenderade värden finns i tabellformat, men ej implementerat som notiser. Godkännande av villkor är inte heller implementerat än. |
+   | 4.1.2 | Delvis implementerat | Krav på att fylla i födelsedatum för registrering, registrering kan ej genomföras om användare är under 18. Feedback på hur användaren ligger till i förhållande till rekommenderade värden finns i tabellformat, men ej implementerat som notiser.  |
 
 
 ### 4.2 Lagar & Standarder
