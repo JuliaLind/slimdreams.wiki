@@ -18,8 +18,11 @@
 
 ## Google lighthouse - 2025-05-25
 
-![bild](https://github.com/user-attachments/assets/df838d2c-ef09-4e11-b388-359914ee4518)
-![bild](https://github.com/user-attachments/assets/dd69ccf6-72ce-4ed7-9dbc-ad3f8cf80702)
+
+<img src="https://github.com/user-attachments/assets/df838d2c-ef09-4e11-b388-359914ee4518" width="400" alt="Google lighthouse before" />
+
+<img src="https://github.com/user-attachments/assets/dd69ccf6-72ce-4ed7-9dbc-ad3f8cf80702" width="400" alt="Google lighthouse after" />
+
 
 På inloggningssidan har formuläret accessibility varningar i form av felaktiga aria labels - dessa kommer från Primevue komponenter och kan tyvärr inte åtgärdas utan att ersätta komponenterna med generiska HTML element, har ej åtgärdats pga tidsbegräsning.
 
