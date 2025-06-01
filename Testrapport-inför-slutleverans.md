@@ -1,14 +1,14 @@
 # Tester genomförda inför slutleverans
 
-## installera PWA via safari 2025-05-28
+## installera PWA 2025-05-28
 
-1. på dator
+1. på dator via Chrome
 <img src="https://github.com/user-attachments/assets/856b5de6-da4a-44a8-8e09-ad8848053080" width="500" alt="Install app" />
 <img src="https://github.com/user-attachments/assets/4ded1404-aa63-42f5-afd3-28d3cb3a1762" width="500" alt="Pin to taskbar" />
 <img src="https://github.com/user-attachments/assets/f2218751-f754-4c25-8c47-bb0164996a10" width="500" alt="Installed on computer" />
 
 
-2. på telefon  
+2. på telefon via Safari
 
 <img src="https://github.com/user-attachments/assets/84f12fe2-e7dc-48e4-8363-28bd40e354c9" width="250" alt="Installed on phone" />
 
