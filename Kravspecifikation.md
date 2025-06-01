@@ -43,7 +43,7 @@
 3. Applikationen ska innehålla livsmedel som saknar fullständig data. Dessa ska ej gå att använda innan saknad information har kompletteras. En autentiserad användare ska kunna komplettera saknad data, som då kommer att sparas för framtida användning av samtliga användare.
 4. En användare ska kunna spara portionsstorlek av en matvara i gram och nästa gång kunna välja mellan gram och portion i dropdown listan för enhet. Portionsstorlek ska sparas individuellt per användare och olika användare ska kunna definiera olika portionsstorlek för en och samma matvara.
 5. Användaren ska även kunna skapa kombinerade matvaror utifrån de befintliga
-6. Användare ska kunna till en matvara som saknas i listan
+6. Användare ska kunna lägga till en matvara som saknas i listan
 
 ### 5. Individuellt schema
 
