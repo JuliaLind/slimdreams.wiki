@@ -1,4 +1,8 @@
-# Testing
+# Testing  
+
+Report from latest user-testing available here: [https://github.com/JuliaLind/slimdreams/wiki/Testrapport-%E2%80%90-anv%C3%A4ndartest-2025%E2%80%9006%E2%80%9001](https://github.com/JuliaLind/slimdreams/wiki/Testrapport-%E2%80%90-anv%C3%A4ndartest-2025%E2%80%9006%E2%80%9001)  
+
+Report from latest runs of automated tests available here: [https://github.com/JuliaLind/slimdreams/wiki/Testrapport-inf%C3%B6r-slutleverans](https://github.com/JuliaLind/slimdreams/wiki/Testrapport-inf%C3%B6r-slutleverans)  
 
 ## Automated tests    
 
@@ -56,6 +60,7 @@ Run e2e tests with Cypress GUI (useful for debugging and visual checks): ```npm 
 Instruciton for manual tests of a few of the requirements are available here:   
 [https://github.com/JuliaLind/slimdreams/tree/main/manual-tests](https://github.com/JuliaLind/slimdreams/tree/main/manual-tests)  
 
-Note that the manual tests include url to the old production server. When testing, you shoudl replace https://cscloud6-36.lnu.se](https://cscloud6-36.lnu.se with https://julia-lnu.duckdns.org
+Note that the manual tests include url to the old production server. When testing, you shoudl replace https://cscloud6-36.lnu.se](https://cscloud6-36.lnu.se with https://julia-lnu.duckdns.org  
+
 
 
