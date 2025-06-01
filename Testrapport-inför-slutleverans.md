@@ -3,7 +3,7 @@
 ## installera PWA via safari 2025-05-28
 
 1. på dator
-<img src="https://github.com/user-attachments/assets/856b5de6-da4a-44a8-8e09-ad8848053080" style="width=500px;" alt="test html" />
+<img src="https://github.com/user-attachments/assets/856b5de6-da4a-44a8-8e09-ad8848053080" style="width=250px;" alt="Install app" />
 
 ![bild](https://github.com/user-attachments/assets/856b5de6-da4a-44a8-8e09-ad8848053080)
 
