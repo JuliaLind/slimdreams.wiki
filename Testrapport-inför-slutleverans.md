@@ -10,7 +10,8 @@
 
 2. på telefon  
 
-![bild](https://github.com/user-attachments/assets/84f12fe2-e7dc-48e4-8363-28bd40e354c9)
+<img src="https://github.com/user-attachments/assets/84f12fe2-e7dc-48e4-8363-28bd40e354c9" width="500" alt="Installed on phone" />
+
 
 ## Google lighthouse - 2025-05-25
 
