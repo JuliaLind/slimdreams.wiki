@@ -5,12 +5,11 @@
 1. på dator
 <img src="https://github.com/user-attachments/assets/856b5de6-da4a-44a8-8e09-ad8848053080" width="500" alt="Install app" />
 <img src="https://github.com/user-attachments/assets/4ded1404-aa63-42f5-afd3-28d3cb3a1762" width="500" alt="Pin to taskbar" />
+<img src="https://github.com/user-attachments/assets/f2218751-f754-4c25-8c47-bb0164996a10" width="500" alt="Installed on computer" />
 
-![bild](https://github.com/user-attachments/assets/f2218751-f754-4c25-8c47-bb0164996a10)
 
 2. på telefon  
 
-![bild](https://github.com/user-attachments/assets/2a0bd2de-40aa-4dc6-a587-b28384f04285)
 ![bild](https://github.com/user-attachments/assets/84f12fe2-e7dc-48e4-8363-28bd40e354c9)
 
 ## Google lighthouse - 2025-05-25
