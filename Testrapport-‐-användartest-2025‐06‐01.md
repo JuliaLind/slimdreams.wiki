@@ -3,16 +3,31 @@ Användaren fick följande uppdrag, utan tydliga instruktioner:
 
 ## 1. Skapa ett nytt konto  
 Användaren har mörkt läge som standardinställning. Under testningen upptäcktes att PrimeVue-komponenter anpassade sig automatiskt till detta, men egen kod gjorde inte det – vilket ledde till delvis dålig kontrast på sidan. Användaren kunde bl.a. inte urskilja registreringslänken på inloggningssidan, och även länken till villkoren var svår att se. Därför missade användaren informationen om att appen har 18-årsgräns.  
-Inputfälten var det inga problem med då text-färgen var anpassad efter den mörka bakgrundsfärgen.
+Inputfälten var det inga problem med då text-färgen var anpassad efter den mörka bakgrundsfärgen.  
+
+![bild](https://github.com/user-attachments/assets/7ee99586-7bdd-46e8-a3cb-d0a0cb7eb4f9)
+![bild](https://github.com/user-attachments/assets/67b1f594-0787-472a-a482-440f829d80cc)
+
+
 
 ## 2. Logga in på nya kontot  
 Inga problem vid inloggning - styligen såg lite "off" ut med mörk bakgrund i input fält, mot den annars vita sidan, men texten i inputfälten var justerad efter bakgrund och var i tydlig kontrast.
 
 ## 3. Fylla i profildetaljer  
-Eftersom mörkt läge aktiverades blev bakgrunden bakom de flesta element mörk, men text-färgen blev bara anpassad på de element som inte jag explicit satt färg på - de senarenämnda är fortfarande synliga men med sämre kontrast vilket påverkar tillgängligheten.
+Eftersom mörkt läge aktiverades blev bakgrunden bakom de flesta element mörk, men text-färgen blev bara anpassad på de element som inte jag explicit satt färg på - de senarenämnda är fortfarande synliga men med sämre kontrast vilket påverkar tillgängligheten.  
+
+![bild](https://github.com/user-attachments/assets/01377461-2340-4658-8ebf-aaf2a879b23d)
+![bild](https://github.com/user-attachments/assets/2b1e356c-4c17-4611-865a-c824821ad2a7)
+![bild](https://github.com/user-attachments/assets/068f64f5-0d02-433b-a25a-b5d0b33a47bb)
+
+
+
+
 
 ## 4. Registrera den senaste måltiden användaren ätit  
 Bortsett från färgsättningen förstod användaren enkelt var han skulle klicka för att registrera sin måltid.  
+
+![bild](https://github.com/user-attachments/assets/88da7bf6-61dd-4549-ac3e-1ec0903224d1)
   
 Överlag upplevdes appen som användbar och användarvänlig. Det var enkelt att registrera sig, och att navigera på sidan. Användaren gillade särskilt den direkta feedbacken kring näringsintag som man fick när man justerade vikt på matvara innan tilläggning i måltid.  
 
