@@ -12,6 +12,9 @@
 
 <img src="https://github.com/user-attachments/assets/84f12fe2-e7dc-48e4-8363-28bd40e354c9" width="250" alt="Installed on phone" />
 
+<img src="https://github.com/user-attachments/assets/421775c0-fc9c-453c-bc0b-eac985c39dac" width="250" alt="Installed on phone 2" />
+
+
 
 ## Google lighthouse - 2025-05-25
 
