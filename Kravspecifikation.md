@@ -228,7 +228,7 @@ För att säkerställa att jag har en fungerande produkt att visa upp kommer jag
 
 | Krav | Status | Kommentar |
 |------|--------|-----------|
-| 3.1 | N/A | Versionshanteringen har fått prioriteras bort och kommer att påbörjas i samband med att projektet flyttas till Open Source repo på Github |
+| 3.1 | OK | Auth-server är på version 3.1.1, data-server och web-server har marketats med initial vesrion i samband med första release på publik github repo |
 
 ### 3.2 Kodstandard
 
