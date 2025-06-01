@@ -94,3 +94,8 @@ På inloggningssidan har formuläret accessibility varningar i form av felaktiga
 Obs! nedan coverage inkluderar inte de klasser som inte har några enhetstester än! bort se från "all-files"-coverage - är egentligen mycket lägre
 
 ![data-server unit test coverage](https://github.com/user-attachments/assets/7737992e-6738-4b62-a902-edcb35a6e7d9)
+
+## Kända buggar
+
+1. Bild på produkt som tagits av användaren behåller inte original aspect ratio vid omskalning  
+2. App installerad på telefon har från och till viss fördröjning innan data uppdateras på klienten. Samma problem upplevs inte på installerad app på dator
