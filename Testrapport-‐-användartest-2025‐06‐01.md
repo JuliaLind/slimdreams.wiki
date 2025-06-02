@@ -26,7 +26,7 @@ Eftersom mörkt läge aktiverades blev bakgrunden bakom de flesta element mörk,
 ## 4. Registrera den senaste måltiden användaren ätit  
 Bortsett från färgsättningen förstod användaren enkelt var han skulle klicka för att registrera sin måltid.  
 
-<img src="https://github.com/user-attachments/assets/88da7bf6-61dd-4549-ac3e-1ec0903224d1" width="400" alt="" />
+<img src="https://github.com/user-attachments/assets/88da7bf6-61dd-4549-ac3e-1ec0903224d1" width="600" alt="" />
 
   
 Överlag upplevdes appen som användbar och användarvänlig. Det var enkelt att registrera sig, och att navigera på sidan. Användaren gillade särskilt den direkta feedbacken kring näringsintag som man fick när man justerade vikt på matvara innan tilläggning i måltid.  
