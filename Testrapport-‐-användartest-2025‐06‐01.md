@@ -5,7 +5,7 @@ Användaren fick följande uppdrag, utan tydliga instruktioner:
 Användaren har mörkt läge som standardinställning. Under testningen upptäcktes att PrimeVue-komponenter anpassade sig automatiskt till detta, men egen kod gjorde inte det – vilket ledde till delvis dålig kontrast på sidan. Användaren kunde bl.a. inte urskilja registreringslänken på inloggningssidan, och även länken till villkoren var svår att se. Därför missade användaren informationen om att appen har 18-årsgräns.  
 Inputfälten var det inga problem med då text-färgen var anpassad efter den mörka bakgrundsfärgen.  
 <img src="https://github.com/user-attachments/assets/7ee99586-7bdd-46e8-a3cb-d0a0cb7eb4f9" width="400" alt="log in" />
-<img src="https://github.com/user-attachments/assets/67b1f594-0787-472a-a482-440f829d80cc" width="400" alt="log in" />
+<img src="https://github.com/user-attachments/assets/67b1f594-0787-472a-a482-440f829d80cc" width="400" alt="register" />
 
 
 
