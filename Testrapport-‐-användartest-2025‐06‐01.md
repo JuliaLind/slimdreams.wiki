@@ -32,5 +32,5 @@ Bortsett från färgsättningen förstod användaren enkelt var han skulle klick
 Överlag upplevdes appen som användbar och användarvänlig. Det var enkelt att registrera sig, och att navigera på sidan. Användaren gillade särskilt den direkta feedbacken kring näringsintag som man fick när man justerade vikt på matvara innan tilläggning i måltid.  
 
 ## Behöver åtgärdas
-Alternativ 1: Antingen egen css/textfärg till användarens mode-preferens
+Alternativ 1: Antingen egen css/textfärg till användarens mode-preferens  
 Alternativ 2: overridea Primevues styling till att alltid visa samma bakgrunds- respektive text-färger oavsett användarens preferens.
