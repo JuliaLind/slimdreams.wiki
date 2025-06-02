@@ -14,10 +14,10 @@ Inga problem vid inloggning - styligen såg lite "off" ut med mörk bakgrund i i
 
 ## 3. Fylla i profildetaljer  
 Eftersom mörkt läge aktiverades blev bakgrunden bakom de flesta element mörk, men text-färgen blev bara anpassad på de element som inte jag explicit satt färg på - de senarenämnda är fortfarande synliga men med sämre kontrast vilket påverkar tillgängligheten.  
+<img src="https://github.com/user-attachments/assets/01377461-2340-4658-8ebf-aaf2a879b23d" width="400" alt="" />
+<img src="https://github.com/user-attachments/assets/2b1e356c-4c17-4611-865a-c824821ad2a7" width="400" alt="" />
+<img src="https://github.com/user-attachments/assets/068f64f5-0d02-433b-a25a-b5d0b33a47bb" width="400" alt="" />
 
-![bild](https://github.com/user-attachments/assets/01377461-2340-4658-8ebf-aaf2a879b23d)
-![bild](https://github.com/user-attachments/assets/2b1e356c-4c17-4611-865a-c824821ad2a7)
-![bild](https://github.com/user-attachments/assets/068f64f5-0d02-433b-a25a-b5d0b33a47bb)
 
 
 
